@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a DoHome outlet",
+        "data": {
+          "host": "IP address"
+        },
+        "description": "Enter your DoHome outlet's local IPv4 address. You can find it in your router's device list. Home Assistant identifies the outlet over UDP port 6091 and adds a switch.",
+        "data_description": {
+          "host": "Your outlet's local address, for example 192.168.1.100."
+        }
+      }
+    },
+    "error": {
+      "invalid_ip": "Enter a valid IPv4 address.",
+      "cannot_connect": "Check the IP address and make sure the outlet has power and Home Assistant can reach it over UDP port 6091. DoHome outlets of type _DT-PLUG are supported."
+    },
+    "abort": {
+      "already_configured": "This outlet is already configured."
+    }
+  }
+}

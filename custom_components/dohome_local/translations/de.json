@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "DoHome-Steckdose hinzufügen",
+        "data": {
+          "host": "IP-Adresse"
+        },
+        "description": "Gib die lokale IPv4-Adresse deiner DoHome-Steckdose ein. Du findest sie in der Geräteliste deines Routers. Home Assistant erkennt die Steckdose über UDP-Port 6091 und legt einen Schalter an.",
+        "data_description": {
+          "host": "Die lokale Adresse deiner Steckdose, zum Beispiel 192.168.1.100."
+        }
+      }
+    },
+    "error": {
+      "invalid_ip": "Bitte eine gültige IPv4-Adresse eingeben.",
+      "cannot_connect": "Prüfe die IP-Adresse und ob die Steckdose eingeschaltet und von Home Assistant über UDP-Port 6091 erreichbar ist. Unterstützt werden DoHome-Steckdosen vom Typ _DT-PLUG."
+    },
+    "abort": {
+      "already_configured": "Diese Steckdose ist bereits eingerichtet."
+    }
+  }
+}

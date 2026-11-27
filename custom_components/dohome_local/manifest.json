@@ -1,0 +1,10 @@
+{
+  "domain": "dohome_local",
+  "name": "DoHome Local",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/SmartArduino/DoHome/tree/master/DoHome_HassAssistant_Component",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "version": "1.0.1"
+}
